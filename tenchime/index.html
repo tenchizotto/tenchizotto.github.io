@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tenchime — Navegador Android</title>
+<meta name="description" content="Baixe o Tenchime, o navegador Android do Tenchizotto que abre arquivos HTML direto do celular.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100dvh; background:#0b1020; color:#eef2ff;
+    display:flex; flex-direction:column; align-items:center;
+    padding:40px 20px;
+    background-image:
+      radial-gradient(600px 300px at 20% -5%, rgba(99,102,241,.35), transparent 60%),
+      radial-gradient(600px 300px at 85% 0%, rgba(34,211,238,.22), transparent 60%);
+  }
+  .back { align-self:flex-start; color:#a5b4fc; text-decoration:none; font-weight:600; font-size:15px; }
+  .icon { font-size:64px; margin-top:36px; }
+  h1 { font-size:clamp(32px,7vw,48px); margin:14px 0 10px; text-align:center; }
+  h1 span { background:linear-gradient(90deg,#818cf8,#22d3ee); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .sub { color:#a8b3c7; text-align:center; max-width:540px; line-height:1.6; font-size:16px; }
+  .features { margin:30px 0; display:grid; gap:12px; width:100%; max-width:540px; }
+  .features div {
+    background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.10);
+    border-radius:14px; padding:14px 18px; color:#cbd5e1; line-height:1.5; font-size:15px;
+  }
+  a.download {
+    display:inline-block; text-decoration:none; color:#06202b; font-weight:800; font-size:17px;
+    background:linear-gradient(90deg,#818cf8,#22d3ee);
+    padding:16px 34px; border-radius:999px;
+  }
+  .note { margin-top:16px; color:#64748b; font-size:13px; text-align:center; line-height:1.6; max-width:480px; }
+</style>
+</head>
+<body>
+  <a class="back" href="../">← Voltar aos projetos</a>
+  <div class="icon">🌐</div>
+  <h1>Ten<span>chime</span></h1>
+  <p class="sub">Um navegador Android leve, feito pelo Tenchizotto, que abre arquivos HTML direto do seu celular — perfeito pra rodar seus projetos e jogos sem depender de outro navegador.</p>
+
+  <div class="features">
+    <div>📂 <strong>Abre arquivos HTML</strong> do aparelho, com seus dados salvos por projeto.</div>
+    <div>🧭 Abas, histórico, favoritos, modo desktop e downloads de verdade.</div>
+    <div>🎥 Compartilhamento de tela dentro dos apps abertos nele.</div>
+    <div>🪶 Leve: o APK tem menos de 100 KB.</div>
+  </div>
+
+  <a class="download" href="./Tenchime.apk" download>⬇ Baixar Tenchime.apk</a>
+  <p class="note">Android 8 ou mais novo. Como o app não está na Play Store, o Android pode pedir pra permitir a instalação — é só confirmar.</p>
+</body>
+</html>
